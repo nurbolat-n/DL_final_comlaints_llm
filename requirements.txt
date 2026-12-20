@@ -12,3 +12,4 @@ peft
 bitsandbytes
 accelerate
 matplotlib
+torchao>=0.16.0
